@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/nxc_memcache",
+    "description": "NXC Memcache eZ Publish extension Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/nxc_memcache",
+    "authors": [
+        {
+            "name": "nxc",
+            "homepage": "https://github.com/nxc",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/nxc_memcache/issues",
+        "source": "https://github.com/se7enxweb/nxc_memcache"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "community" },
+        "installer-name": "nxc_memcache",
+        "exponential-extension-name": "nxc_memcache",
+        "ezpublish-legacy-extension-name": "nxc_memcache"
+    }
+}

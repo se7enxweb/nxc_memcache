@@ -3,6 +3,7 @@
     <metadata>
         <name>NXC Memcache</name>
         <version>0.1</version>
+        <status>community</status>
         <copyright>Copyright (C) 2013 NXC AS</copyright>
         <license>GNU GPL v2</license>
     </metadata>

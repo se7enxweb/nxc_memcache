@@ -23,3 +23,5 @@ Example
     nxcMemcache::fetch( 'profiles/bill_gates.txt' )->delete();
     // Remove root dir thus remove all files
     nxcMemcache::fetch( '/' )->delete();
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.

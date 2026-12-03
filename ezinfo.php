@@ -13,6 +13,7 @@ class nxc_memcacheInfo
         return array(
             'Name' => "NXC Memcache",
             'Version' => "0.1",
+            'Official status' => "Community Project",
             'Copyright' => 'Copyright (C) 1999-2013 NXC AS',
             'License' => 'GNU GPL v2',
         );
